@@ -1,0 +1,21 @@
+{
+  "name": "gmail-agent",
+  "version": "1.0.0",
+  "description": "Aethiq Gmail automation agent — trashes stale unread emails and purges trash on schedule.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "auth": "node authorize.js",
+    "run-now": "node src/index.js --run-now",
+    "dry-run": "node src/index.js --dry-run"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^144.0.0",
+    "node-cron": "^3.0.3"
+  }
+}
